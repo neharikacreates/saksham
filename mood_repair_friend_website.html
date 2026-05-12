@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Official Mood Repair Website</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f8d7e8,#dff4ff,#fef6d8);padding:18px;color:#333}
+.card{width:100%;max-width:420px;background:rgba(255,255,255,.9);border-radius:24px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:center}
+h1{font-size:1.6rem;line-height:1.35;margin-bottom:12px}
+p{font-size:1rem;line-height:1.6;margin:14px 0}
+button{border:none;background:#ff8fb1;color:#fff;padding:14px 18px;border-radius:999px;font-size:1rem;font-weight:700;width:100%;margin-top:16px;cursor:pointer;box-shadow:0 6px 16px rgba(255,143,177,.35)}
+button:active{transform:scale(.98)}
+.small{font-size:.95rem;color:#666}
+.letter{text-align:left;background:#fffafc;padding:18px;border-radius:18px;border:1px solid #ffd6e4}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<div class="card" id="page1">
+<h1>⚠️ Warning: Detected one upset idiot.</h1>
+<p class="small">Initiating recovery protocol...</p>
+<button onclick="showPage(2)">Fix Me</button>
+</div>
+
+<div class="card hidden" id="page2">
+<p>ts nigga really needs a button to fix him💔, ok wtv u gay mf</p>
+<button onclick="showPage(3)">cheer me up fr now</button>
+</div>
+
+<div class="card hidden" id="page3">
+<div class="letter">
+<p>ik i haven't known u for long so idk the right words that would comfort you, but i genuinely think ur soo amazing.</p>
+<p>i like your gay ass humor and your style :D the way you were upset i could tell your problems are 10/10, BUT SO ARE YOU??</p>
+<p>also anytime you feel down, there's bitchass out there praying exactly that, so get your ass up gng we got opps to prove wrong.</p>
+<p>lastly, i wanna say you're very adorable and admirable (in a platonic way ofc)</p>
+</div>
+</div>
+
+<script>
+function showPage(n){document.querySelectorAll('.card').forEach(c=>c.classList.add('hidden'));document.getElementById('page'+n).classList.remove('hidden');}
+</script>
+</body>
+</html>
